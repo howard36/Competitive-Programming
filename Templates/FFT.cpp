@@ -32,8 +32,7 @@ const double pi = 4 * atan(1.0);
 void FFT(cd* a, int N, bool inverse) {
 	if (N == 1) //base case
 		return;
-	vector<cd> temp;
-	temp.reserve(N / 2);
+	vector<cd> temp(N / 2);
 	for (int i = 0; i < N / 2; i++) {
 		temp[i] = a[2 * i + 1];
 		a[i] = a[2 * i];
