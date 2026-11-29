@@ -10,7 +10,7 @@ int N;
 struct node { int max = 0, sum = 0, lazy = 0; };
 
 node segtree[2 * MAXN];
-int segsize[MAXN];
+int segsize[2 * MAXN];
 bool modified[MAXN];
 
 //apply modification to node
